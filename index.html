@@ -1,0 +1,475 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Alex Carter - Frontend & Full Stack Developer Portfolio. Building modern, responsive and performant web experiences." />
+  <title>Alex Carter | Frontend & Full Stack Developer</title>
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/svg+xml" href="assets/icons/favicon.svg" />
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Sora:wght@400;600;700;800&display=swap" rel="stylesheet" />
+
+  <!-- Styles -->
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+
+<body>
+  <!-- ==================== PAGE TRANSITION OVERLAY ==================== -->
+  <div class="page-transition">
+    <div class="transition-logo">AC</div>
+  </div>
+
+  <!-- ==================== NAVBAR ==================== -->
+  <header class="navbar" id="navbar">
+    <div class="container navbar-inner">
+      <a href="index.html" class="logo">CodeCraft<span class="logo-dot">.</span></a>
+
+      <nav class="nav-links" id="navLinks" aria-label="Primary navigation">
+        <a href="index.html" class="nav-link active">Home</a>
+        <a href="about.html" class="nav-link">About</a>
+        <a href="skills.html" class="nav-link">Skills</a>
+        <a href="contact.html" class="nav-link">Contact</a>
+        <span class="nav-indicator" id="navIndicator"></span>
+      </nav>
+
+      <a href="contact.html" class="btn btn-primary nav-cta">Hire Me</a>
+
+      <button class="hamburger" id="hamburger" aria-label="Open menu" aria-expanded="false">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- ==================== MAIN ==================== -->
+  <main>
+    <!-- ==================== HERO SECTION ==================== -->
+    <section class="hero" id="home">
+      <!-- Animated background elements -->
+      <div class="hero-bg">
+        <div class="blob blob-1"></div>
+        <div class="blob blob-2"></div>
+        <div class="grid-overlay"></div>
+        <div class="floating-shape shape-1" data-speed="0.06">✦</div>
+        <div class="floating-shape shape-2" data-speed="0.09"></></div>
+        <div class="floating-shape shape-3" data-speed="0.04">&#123;&#125;</div>
+      </div>
+
+      <div class="container hero-content">
+        <div class="hero-text">
+          <span class="hero-badge reveal-item">👋 Hello, I'm</span>
+          <h1 class="hero-title reveal-item">
+            <span class="line"><span class="line-inner">Coder</span></span>
+            <span class="line"><span class="line-inner">_    Babu</span></span>
+          </h1>
+          <p class="hero-role reveal-item">
+            <span class="role-prefix">I'm a</span>
+            <span class="type-wrap" id="typeEffect">
+              <span class="typed-text" id="typedText"></span><span class="cursor">|</span>
+            </span>
+          </p>
+          <p class="hero-desc reveal-item">
+            I craft modern, responsive and high-performance web experiences
+            that blend clean code with beautiful design. Turning ideas into
+            digital reality.
+          </p>
+
+          <!-- CTA Buttons -->
+          <div class="hero-cta reveal-item">
+            <a href="#projects" class="btn btn-primary">View My Work</a>
+            <a href="contact.html" class="btn btn-outline">Contact Me</a>
+          </div>
+
+          <!-- Social Icons -->
+          <div class="social-links reveal-item">
+            <a href="#" aria-label="GitHub"><img src="assets/icons/github.svg" alt="GitHub" /></a>
+            <a href="#" aria-label="LinkedIn"><img src="assets/icons/linkedin.svg" alt="LinkedIn" /></a>
+            <a href="#" aria-label="Twitter"><img src="assets/icons/twitter.svg" alt="Twitter" /></a>
+            <a href="#" aria-label="Instagram"><img src="assets/icons/instagram.svg" alt="Instagram" /></a>
+          </div>
+        </div>
+
+        <!-- Hero Image -->
+        <div class="hero-visual reveal-item">
+          <div class="image-frame">
+            <div class="image-glow"></div>
+            <div class="avatar">
+              <!-- Developer avatar placeholder using initials -->
+              <span class="avatar-letters">AC</span>
+              <div class="avatar-status">
+                <span class="status-dot"></span> Available for work
+              </div>
+            </div>
+            <!-- Floating badges -->
+            <div class="float-badge badge-code"></></div>
+            <div class="float-badge badge-exp">2+ yrs<br /><small>Experience</small></div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Scroll indicator -->
+      <a href="#about-preview" class="scroll-indicator" aria-label="Scroll down">
+        <span class="mouse"><span class="wheel"></span></span>
+      </a>
+    </section>
+
+    <!-- ==================== ABOUT PREVIEW ==================== -->
+    <section class="section about-preview" id="about-preview">
+      <div class="container">
+        <div class="about-grid reveal-up">
+          <div class="about-image">
+            <div class="about-img-frame">
+              <span class="about-letters">AC</span>
+              <div class="experience-tag">
+                <strong>2+</strong> Years <br />Experience
+              </div>
+            </div>
+          </div>
+          <div class="about-text">
+            <span class="section-tag">About Me</span>
+            <h2 class="section-title">Turning Ideas Into <span class="gradient-text">Digital Products</span></h2>
+            <p>
+              I'm a passionate developer focused on building clean, scalable and
+              user-friendly web applications. My journey started with curiosity
+              and grew into a full-stack skill set.
+            </p>
+            <div class="edu-summary">
+              <div class="edu-item">
+                <span class="edu-icon">🎓</span>
+                <div>
+                  <h4>Computer Science</h4>
+                  <p>Tech University · 2020 - 2024</p>
+                </div>
+              </div>
+              <div class="edu-item">
+                <span class="edu-icon">💼</span>
+                <div>
+                  <h4>Web Developer</h4>
+                  <p>Freelance &amp; Agency Work</p>
+                </div>
+              </div>
+            </div>
+            <a href="about.html" class="btn btn-outline">Read More →</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== SKILLS PREVIEW ==================== -->
+    <section class="section skills-preview" id="skills">
+      <div class="container">
+        <div class="section-head reveal-up">
+          <span class="section-tag">My Skills</span>
+          <h2 class="section-title">Technologies I <span class="gradient-text">Work With</span></h2>
+          <p>Tools and technologies I use to bring ideas to life.</p>
+        </div>
+
+        <div class="skills-grid">
+          <!-- Skill Cards -->
+          <div class="skill-card reveal-up">
+            <div class="skill-icon"><img src="assets/icons/html.svg" alt="HTML5" /></div>
+            <h3>HTML5</h3>
+            <div class="progress"><span class="progress-bar" data-progress="95"></span></div>
+            <span class="percent">95%</span>
+          </div>
+          <div class="skill-card reveal-up">
+            <div class="skill-icon"><img src="assets/icons/css.svg" alt="CSS3" /></div>
+            <h3>CSS3</h3>
+            <div class="progress"><span class="progress-bar" data-progress="90"></span></div>
+            <span class="percent">90%</span>
+          </div>
+          <div class="skill-card reveal-up">
+            <div class="skill-icon"><img src="assets/icons/javascript.svg" alt="JavaScript" /></div>
+            <h3>JavaScript</h3>
+            <div class="progress"><span class="progress-bar" data-progress="85"></span></div>
+            <span class="percent">85%</span>
+          </div>
+          <div class="skill-card reveal-up">
+            <div class="skill-icon"><img src="assets/icons/react.svg" alt="React" /></div>
+            <h3>React</h3>
+            <div class="progress"><span class="progress-bar" data-progress="80"></span></div>
+            <span class="percent">80%</span>
+          </div>
+          <div class="skill-card reveal-up">
+            <div class="skill-icon"><img src="assets/icons/nodejs.svg" alt="Node.js" /></div>
+            <h3>Node.js</h3>
+            <div class="progress"><span class="progress-bar" data-progress="75"></span></div>
+            <span class="percent">75%</span>
+          </div>
+          <div class="skill-card reveal-up">
+            <div class="skill-icon"><img src="assets/icons/mongodb.svg" alt="MongoDB" /></div>
+            <h3>MongoDB</h3>
+            <div class="progress"><span class="progress-bar" data-progress="70"></span></div>
+            <span class="percent">70%</span>
+          </div>
+          <div class="skill-card reveal-up">
+            <div class="skill-icon"><img src="assets/icons/git.svg" alt="Git" /></div>
+            <h3>Git / GitHub</h3>
+            <div class="progress"><span class="progress-bar" data-progress="85"></span></div>
+            <span class="percent">85%</span>
+          </div>
+          <div class="skill-card reveal-up">
+            <div class="skill-icon"><img src="assets/icons/responsive.svg" alt="Responsive Design" /></div>
+            <h3>Responsive Design</h3>
+            <div class="progress"><span class="progress-bar" data-progress="92"></span></div>
+            <span class="percent">92%</span>
+          </div>
+        </div>
+
+        <div class="center-btn reveal-up">
+          <a href="skills.html" class="btn btn-primary">View All Skills</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== PROJECTS ==================== -->
+    <section class="section projects" id="projects">
+      <div class="container">
+        <div class="section-head reveal-up">
+          <span class="section-tag">Portfolio</span>
+          <h2 class="section-title">Featured <span class="gradient-text">Projects</span></h2>
+          <p>A selection of projects I've designed and built.</p>
+        </div>
+
+        <div class="projects-grid">
+          <!-- Project 1 -->
+          <article class="project-card reveal-up">
+            <div class="project-image">
+              <div class="project-thumb proj-1"><span>E-commerce</span></div>
+              <div class="project-links">
+                <a href="#" aria-label="Live demo"><img src="assets/icons/external.svg" alt="Live demo" /></a>
+                <a href="#" aria-label="GitHub"><img src="assets/icons/github.svg" alt="GitHub" /></a>
+              </div>
+            </div>
+            <div class="project-info">
+              <h3>ShopVerse</h3>
+              <p>Full-featured e-commerce platform with cart, payments and admin dashboard.</p>
+              <div class="tech-tags">
+                <span>React</span><span>Node.js</span><span>MongoDB</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 2 -->
+          <article class="project-card reveal-up">
+            <div class="project-image">
+              <div class="project-thumb proj-2"><span>Dashboard</span></div>
+              <div class="project-links">
+                <a href="#" aria-label="Live demo"><img src="assets/icons/external.svg" alt="Live demo" /></a>
+                <a href="#" aria-label="GitHub"><img src="assets/icons/github.svg" alt="GitHub" /></a>
+              </div>
+            </div>
+            <div class="project-info">
+              <h3>Analytics Dash</h3>
+              <p>Real-time analytics dashboard with charts, filters and data visualization.</p>
+              <div class="tech-tags">
+                <span>React</span><span>Express</span><span>Chart.js</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 3 -->
+          <article class="project-card reveal-up">
+            <div class="project-image">
+              <div class="project-thumb proj-3"><span>Task App</span></div>
+              <div class="project-links">
+                <a href="#" aria-label="Live demo"><img src="assets/icons/external.svg" alt="Live demo" /></a>
+                <a href="#" aria-label="GitHub"><img src="assets/icons/github.svg" alt="GitHub" /></a>
+              </div>
+            </div>
+            <div class="project-info">
+              <h3>TaskFlow</h3>
+              <p>Collaborative task management app with drag &amp; drop and real-time sync.</p>
+              <div class="tech-tags">
+                <span>React</span><span>Node.js</span><span>Socket.io</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 4 -->
+          <article class="project-card reveal-up">
+            <div class="project-image">
+              <div class="project-thumb proj-4"><span>Portfolio</span></div>
+              <div class="project-links">
+                <a href="#" aria-label="Live demo"><img src="assets/icons/external.svg" alt="Live demo" /></a>
+                <a href="#" aria-label="GitHub"><img src="assets/icons/github.svg" alt="GitHub" /></a>
+              </div>
+            </div>
+            <div class="project-info">
+              <h3>Creative Studio</h3>
+              <p>Modern agency website with smooth scroll animations and CMS blog.</p>
+              <div class="tech-tags">
+                <span>HTML</span><span>CSS</span><span>GSAP</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 5 -->
+          <article class="project-card reveal-up">
+            <div class="project-image">
+              <div class="project-thumb proj-5"><span>Chat App</span></div>
+              <div class="project-links">
+                <a href="#" aria-label="Live demo"><img src="assets/icons/external.svg" alt="Live demo" /></a>
+                <a href="#" aria-label="GitHub"><img src="assets/icons/github.svg" alt="GitHub" /></a>
+              </div>
+            </div>
+            <div class="project-info">
+              <h3>ChatterBox</h3>
+              <p>Real-time messaging app with rooms, typing indicators and media sharing.</p>
+              <div class="tech-tags">
+                <span>React</span><span>Socket.io</span><span>MongoDB</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 6 -->
+          <article class="project-card reveal-up">
+            <div class="project-image">
+              <div class="project-thumb proj-6"><span>Weather</span></div>
+              <div class="project-links">
+                <a href="#" aria-label="Live demo"><img src="assets/icons/external.svg" alt="Live demo" /></a>
+                <a href="#" aria-label="GitHub"><img src="assets/icons/github.svg" alt="GitHub" /></a>
+              </div>
+            </div>
+            <div class="project-info">
+              <h3>SkyCast</h3>
+              <p>Weather forecast app with geolocation, 5-day outlook and unit toggle.</p>
+              <div class="tech-tags">
+                <span>JavaScript</span><span>REST API</span><span>CSS</span>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== SERVICES ==================== -->
+    <section class="section services" id="services">
+      <div class="container">
+        <div class="section-head reveal-up">
+          <span class="section-tag">Services</span>
+          <h2 class="section-title">What I <span class="gradient-text">Offer</span></h2>
+          <p>Professional services to help your business grow online.</p>
+        </div>
+
+        <div class="services-grid">
+          <div class="service-card reveal-up">
+            <div class="service-icon">🌐</div>
+            <h3>Web Development</h3>
+            <p>End-to-end web applications built with modern technologies and best practices.</p>
+          </div>
+          <div class="service-card reveal-up">
+            <div class="service-icon">⚛️</div>
+            <h3>Frontend Development</h3>
+            <p>Interactive, dynamic and accessible user interfaces using React and vanilla JS.</p>
+          </div>
+          <div class="service-card reveal-up">
+            <div class="service-icon">📱</div>
+            <h3>Responsive Websites</h3>
+            <p>Pixel-perfect layouts that work flawlessly across all devices and screen sizes.</p>
+          </div>
+          <div class="service-card reveal-up">
+            <div class="service-icon">🎨</div>
+            <h3>UI/UX Implementation</h3>
+            <p>Turning designs into polished, delightful and functional experiences.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== STATISTICS ==================== -->
+    <section class="section stats" id="stats">
+      <div class="container">
+        <div class="stats-grid">
+          <div class="stat-item reveal-up">
+            <span class="stat-number" data-target="40" data-suffix="+">0</span>
+            <span class="stat-label">Projects Completed</span>
+          </div>
+          <div class="stat-item reveal-up">
+            <span class="stat-number" data-target="15" data-suffix="+">0</span>
+            <span class="stat-label">Technologies</span>
+          </div>
+          <div class="stat-item reveal-up">
+            <span class="stat-number" data-target="2" data-suffix="+">0</span>
+            <span class="stat-label">Years Experience</span>
+          </div>
+          <div class="stat-item reveal-up">
+            <span class="stat-number" data-target="25" data-suffix="+">0</span>
+            <span class="stat-label">Happy Clients</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== CTA SECTION ==================== -->
+    <section class="section cta-section" id="cta">
+      <div class="container">
+        <div class="cta-box reveal-up">
+          <h2>Let's Build Something <span class="gradient-text">Amazing</span> Together</h2>
+          <p>Have a project in mind? I'd love to hear about it. Let's collaborate and create something great.</p>
+          <a href="contact.html" class="btn btn-primary btn-lg">Contact Me</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ==================== FOOTER ==================== -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-content">
+        <div class="footer-brand">
+          <a href="index.html" class="logo">Alex<span class="logo-dot">.</span></a>
+          <p>Crafting modern web experiences with clean code and thoughtful design.</p>
+          <div class="social-links">
+            <a href="#" aria-label="GitHub"><img src="assets/icons/github.svg" alt="GitHub" /></a>
+            <a href="#" aria-label="LinkedIn"><img src="assets/icons/linkedin.svg" alt="LinkedIn" /></a>
+            <a href="#" aria-label="Twitter"><img src="assets/icons/twitter.svg" alt="Twitter" /></a>
+            <a href="#" aria-label="Instagram"><img src="assets/icons/instagram.svg" alt="Instagram" /></a>
+          </div>
+        </div>
+        <div class="footer-col">
+          <h4>Quick Links</h4>
+          <a href="index.html">Home</a>
+          <a href="about.html">About</a>
+          <a href="skills.html">Skills</a>
+          <a href="contact.html">Contact</a>
+        </div>
+        <div class="footer-col">
+          <h4>Services</h4>
+          <a href="index.html#services">Web Development</a>
+          <a href="index.html#services">Frontend Development</a>
+          <a href="index.html#services">Responsive Design</a>
+          <a href="index.html#services">UI/UX</a>
+        </div>
+        <div class="footer-col">
+          <h4>Contact</h4>
+          <a href="mailto:hello@alexcarter.dev">hello@alexcarter.dev</a>
+          <a href="tel:+1234567890">+1 (234) 567-890</a>
+          <a href="#">San Francisco, CA</a>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>© <span id="year"></span> Alex Carter. All rights reserved.</p>
+        <p>Built with <span class="heart">♥</span> &amp; vanilla code</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ==================== SCRIPTS ==================== -->
+  <!-- Lenis Smooth Scroll -->
+  <script src="https://unpkg.com/lenis@1.1.14/dist/lenis.min.js"></script>
+  <!-- GSAP -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+  <!-- GSAP ScrollTrigger -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+  <!-- Custom Scripts -->
+  <script src="js/main.js"></script>
+  <script src="js/animations.js"></script>
+</body>
+</html>
